@@ -1,0 +1,7 @@
+bin/
+obj/
+build/
+DxLib/
+.vs/
+*.user
+Log.txt
